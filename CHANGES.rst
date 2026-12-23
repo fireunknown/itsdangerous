@@ -3,6 +3,9 @@ Version 2.3.0
 
 Unreleased
 
+-   ``Serializer.loads`` no longer accepts arbitrary keyword arguments, so
+    unexpected arguments such as ``max_age`` raise ``TypeError`` instead of being
+    silently ignored. :issue:`429`
 -   Drop support for Python 3.8 and 3.9.
 -   Remove previously deprecated code.
 
